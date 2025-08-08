@@ -1,0 +1,15 @@
+meta {
+  name: Consultar a un usuario con ID
+  type: http
+  seq: 3
+}
+
+get {
+  url: http://localhost:3010/usuarios/1
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

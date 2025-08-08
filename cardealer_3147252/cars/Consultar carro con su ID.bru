@@ -1,0 +1,15 @@
+meta {
+  name: Consultar carro con su ID
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://localhost:3010/cars/PRC-234
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
